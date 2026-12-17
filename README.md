@@ -1,12 +1,19 @@
 # Your Pillow Texts You at Midnight
 
+[![make.fun bounty](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/qaz19qpl/pillow-texts-midnight-20261217/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/qaz19qpl/pillow-texts-midnight-20261217/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+
 One short funny line: the 12 a.m. message from the thing you sleep on.
 
 A pillow finally gets the last word. It has heard the therapy recap,
 it has done the supporting — literally, under your head, every night —
 and at midnight it sends one deadpan text about it, drool and all.
 
-## Run
+Built for the [make.fun](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+competition "Your Pillow Texts You at Midnight".
+
+## Run it
 
 ```sh
 node main.ts
@@ -21,8 +28,6 @@ ending with a period, as the competition gate requires).
 (length and closing period), then writes it out. No dependencies,
 no network — everything the entry runs is in this repo.
 
-Built for the make.fun competition
-"Your Pillow Texts You at Midnight"
-(https://make.fun/c/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364).
+---
 
-Referral code: `mq95vk6b`
+Built on [make.fun](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364) · referral_code: `mq95vk6b`
